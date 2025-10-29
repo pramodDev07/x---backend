@@ -34,6 +34,11 @@ exports.logoutUser = async (req, res ) => {
   }
 }
 
+// Get current user
+exports.getMe = async (req, res) => {
+  res.json(req.user);
+};
+
 
 
 

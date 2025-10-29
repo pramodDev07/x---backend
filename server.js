@@ -9,7 +9,7 @@ const PORT = 3000;
 app.use(express.json());
 app.use(cors());
 
-app.use('/auth', authRouter);
+app.use('/api/auth', authRouter);
 
 app.get('/', (req, res) => {
   console.log('Received a request at /');
